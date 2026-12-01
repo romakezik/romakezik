@@ -18,7 +18,7 @@
 ---
 
 
-### 🛠 Tech Stack
+### Tech Stack
 
 - **Frontend:** React 19, TypeScript, TanStack Query v5, Zustand, React Router v8, React Hook Form + Zod, Tailwind CSS 4, Vite.
 - **Backend/DB:** Node.js (Express 5), Prisma ORM, PostgreSQL, Supabase (Auth, RLS), JWT, bcrypt.
@@ -27,6 +27,6 @@
 
 ---
 
-### 🗣 Languages
+### Languages
 - **Russian** — Native
 - **English** — B2 (Upper-Intermediate)
