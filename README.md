@@ -8,7 +8,7 @@
 
 ### Production Experience
 
-**1 year of production engineering**, during which I designed and built two internal products used by **~200 employees**:
+**1 year of production engineering**, during which I designed and built two internal products used by **~400 employees**:
 
 - **Desktop Engineering Suite (Python / PySide6):** 13 calculation modules, deployed via the corporate PLM system, with a self-update pipeline (`bootstrap → launcher → main`).
 - **End-to-end RAG Support Automation:** Redmine ticket intake, hybrid retrieval over the internal knowledge base (vectors + BM25 + reranker), local-LLM answer generation, and human-in-the-loop moderation via a Telegram bot.
